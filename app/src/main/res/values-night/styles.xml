@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cover">#2A2A28</color>
+    <color name="cover_text">#B9B9B3</color>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#7FC4A9</item>
+        <item name="android:statusBarColor">?android:attr/colorBackground</item>
+    </style>
+</resources>
